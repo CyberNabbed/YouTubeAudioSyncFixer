@@ -1,0 +1,27 @@
+{
+  "manifest_version": 2,
+  "name": "YouTube A/V Sync Tuner",
+  "version": "1.0.0",
+  "description": "Shift YouTube audio ± seconds in 0.1 s steps.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "tabs",
+    "*://*.youtube.com/*"
+  ],
+  "browser_action": {
+    "default_title": "A/V Sync",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["content/ytsync.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
+

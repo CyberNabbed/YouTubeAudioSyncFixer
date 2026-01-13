@@ -1,0 +1,35 @@
+body {
+  font-family: system-ui, sans-serif;
+  width: 260px;
+  margin: 10px;
+}
+h1 { font-size: 16px; margin: 0 0 6px; }
+#display {
+  font-size: 24px;
+  text-align: center;
+  margin-bottom: 8px;
+}
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.controls button {
+  flex: 0 0 60px;
+  height: 32px;
+}
+#offsetSlider {
+  flex: 1;
+}
+.row {
+  margin-top: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.hint {
+  font-size: 11px;
+  color: #666;
+  margin-top: 8px;
+}
+
