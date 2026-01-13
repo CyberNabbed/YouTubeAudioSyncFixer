@@ -1,0 +1,1 @@
+This browser extension fixes YouTube lip-sync issues. It allows you to manually offset audio by ±5 seconds—delaying the sound or momentarily freezing the video to align them perfectly using a simple popup slider.
